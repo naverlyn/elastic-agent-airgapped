@@ -1,0 +1,3 @@
+#!/bin/sh
+rm -f /home/fanintekuser/packages/artifacts_elastic/.htaccess
+rm -rf /home/fanintekuser/packages/artifacts_elastic/.abba

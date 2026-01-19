@@ -1,0 +1,11 @@
+services:
+  artifacts-elastic-registry:
+    user: root
+    container_name: artifacts-elastic-registry
+    image: httpd:latest
+    volumes:
+      - ./config/abba:/usr/local/apache2/htdocs/.abba
+      - ./package-registry:/usr/local/apache2/htdocs/packages
+      - ./config/httpd.conf:/usr/local/apache2/conf/httpd.conf
+   ports:
+      - 5000:80

@@ -1,0 +1,94 @@
+/* Reset some basic styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    padding: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+/* Header row styling */
+tr.indexhead {
+    background-color: #4CAF50;
+    color: white;
+}
+
+th.indexcolicon,
+td.indexcolicon {
+    width: 10%;
+    text-align: center;
+}
+
+th.indexcolname,
+td.indexcolname {
+    width: 40%;
+    text-align: left;
+    padding-left: 10px;
+}
+
+th.indexcollastmod,
+td.indexcollastmod {
+    width: 20%;
+    text-align: center;
+}
+
+th.indexcolsize,
+td.indexcolsize {
+    width: 15%;
+    text-align: right;
+    padding-right: 10px;
+}
+
+th.indexcoldesc,
+td.indexcoldesc {
+    width: 15%;
+    text-align: left;
+    padding-left: 10px;
+}
+
+/* Alternating row colors */
+tr.odd {
+    background-color: #f9f9f9;
+}
+
+tr.even {
+    background-color: #ffffff;
+}
+
+/* Horizontal rule row styling */
+tr.breakrow {
+    border-top: 1px solid #ddd;
+}
+
+/* Hover effect on rows */
+tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Add some padding to the cells */
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Make the table responsive */
+@media (max-width: 600px) {
+    table {
+        font-size: 14px;
+    }
+    th, td {
+        padding: 8px;
+    }
+}
+
